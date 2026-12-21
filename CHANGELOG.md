@@ -1,5 +1,11 @@
 # Changelog
 
+### 0.1.57
+
+* Fixed Composer installation failures caused by an obsolete Robo patch.
+* Removed the composer-patches dependency.
+* Updated Robo to 5.2.4.
+
 ### 0.1.56
 
 * Added the diffy auth:register command: create an account (optionally with a coupon) and log in to it.

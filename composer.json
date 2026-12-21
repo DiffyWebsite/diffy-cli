@@ -17,8 +17,7 @@
     "require": {
         "php": "^8.2",
         "ext-json": "*",
-        "consolidation/robo": "^5.1.1",
-        "cweagans/composer-patches": "~2.0",
+        "consolidation/robo": "^5.2.4",
         "diffywebsite/diffy-php": "^1.5",
         "guzzlehttp/guzzle": "^7.15.2",
         "n98/junit-xml": "^1.1"
@@ -53,19 +52,11 @@
     },
     "config": {
         "optimize-autoloader": true,
-        "sort-packages": true,
-        "allow-plugins": {
-            "cweagans/composer-patches": true
-        }
+        "sort-packages": true
     },
     "extra": {
         "branch-alias": {
             "dev-master": "1.x-dev"
-        },
-        "patches": {
-            "consolidation/robo": {
-                "Fix: Add Symfony Console 7.4+ addCommand() compatibility": "https://patch-diff.githubusercontent.com/raw/consolidation/robo/pull/1185.diff"
-            }
         }
     }
 }
