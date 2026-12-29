@@ -1,5 +1,9 @@
 # Changelog
 
+### 0.1.58
+
+* Fixed the `is_integer()` deprecation warning when running commands on PHP 8.6.
+w
 ### 0.1.57
 
 * Fixed Composer installation failures caused by an obsolete Robo patch.

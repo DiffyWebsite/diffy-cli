@@ -17,6 +17,7 @@
     "require": {
         "php": "^8.2",
         "ext-json": "*",
+        "consolidation/annotated-command": "^4.10.6",
         "consolidation/robo": "^5.2.4",
         "diffywebsite/diffy-php": "^1.5",
         "guzzlehttp/guzzle": "^7.15.2",
